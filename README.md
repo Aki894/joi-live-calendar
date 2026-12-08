@@ -20,7 +20,7 @@ When a new weekly schedule is posted, the .ics file is updated in this repo and 
 
 - Streamer: 轴伊Joi_Channel (Bilibili UID 61639371)
 - Weekly schedule topic: 轴轴轴周表
-- This week (11.30~12.6): https://www.bilibili.com/opus/1276853919852527619
+- This week (12.7~12.13): https://www.bilibili.com/opus/1279380576108806161
 
 Events are 2 hours long (assumption) with a reminder 3 minutes before the stream starts. All times are Asia/Taipei.
 
